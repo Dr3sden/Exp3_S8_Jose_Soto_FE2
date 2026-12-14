@@ -1,0 +1,16 @@
+# Esquema de referencia de la API GraphQL simulada.
+type Exercise {
+  name: String!
+  repetitions: String!
+  image: String!
+}
+
+type WorkoutDetails {
+  id: ID!
+  calories: Int!
+  exercises: [Exercise!]!
+}
+
+type Query {
+  workout(id: ID!): WorkoutDetails
+}
